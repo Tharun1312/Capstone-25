@@ -1,0 +1,62 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.property-images img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    max-height: 550px;
+    object-fit: cover;
+}
+
+.property-details {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+}
+
+.price-text {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.price-text-card {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+}
+
+.property-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, .15);
+}
+
+.property-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.toggle-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3rem;
+  color: #555;
+  cursor: pointer;
+  z-index: 10;
+}
